@@ -1,0 +1,17 @@
+name: Notebook behavior
+description: Report a reproducible fictional register interface problem
+body:
+  - type: textarea
+    attributes:
+      label: Steps and window
+      description: Use fictional bundled values only.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Observed and expected behavior
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Browser and viewport
