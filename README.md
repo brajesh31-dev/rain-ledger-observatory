@@ -77,6 +77,14 @@ The official [NASA Space Apps 2025 challenge index](https://www.spaceappschallen
 
 The [NOAA Global Historical Climatology Network Daily documentation](https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily) and [daily data documentation](https://www.ncei.noaa.gov/pub/data/cdo/documentation/GHCND_documentation.pdf) provide conceptual context about daily station records and unreported entries. The historical data query was not accessible in the permitted research interface, so no observational records were imported or invented as official values. The included 120 values are purpose-authored and clearly marked fictional.
 
+## Verified hosted preview
+
+The initial exact 28-path source snapshot ([30115e9bc15bd1dfd26499528aacf273d00ecb5e](https://github.com/brajesh31-dev/rain-ledger-observatory/commit/30115e9bc15bd1dfd26499528aacf273d00ecb5e)) passed [Pages verification and deployment](https://github.com/brajesh31-dev/rain-ledger-observatory/actions/runs/52408125718) and [CodeQL](https://github.com/brajesh31-dev/rain-ledger-observatory/actions/runs/52408125715). [Open the hosted fictional notebook](https://brajesh31-dev.github.io/rain-ledger-observatory/).
+
+Independent live browser verification confirmed the full 60-day receipt is 87.6 mm for Cinder Glass and 75.3 mm for Moss Arcade, with 56 measured days, four missing entries and 29 zero readings each. The paired window contains 53 dates with 87.0 mm and 72.9 mm, giving −14.1 mm. The fictional labels remained visible. Applying January 11 alone reports N/A and 0 measured/1 missing for both gauges, with no paired data. January 1 alone reports valid 0.0 mm for both, one paired date and 0.0 mm difference. February monthly grouping displays 38.4 mm (27/29 measured) and 30.4 mm (28/29 measured); its aligned receipt uses 26 paired dates, 37.8 mm and 30.0 mm, giving −7.8 mm. Reset restores the full original receipt.
+
+The four inspected security alert lists had zero open alerts at that verification point. This records a software test, not weather observations, scientific analysis or a guarantee about future security. A separate broad direct public exact-byte and deployed custom-404 audit was deferred due to the environment's access boundary; the local exact-byte and hosted browser fixture checks remain distinct.
+
 ## Project guides
 
 - [Exact model, units and pair selection](docs/MODEL.md)
