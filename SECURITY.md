@@ -1,0 +1,7 @@
+# Security and privacy
+
+The notebook is a static, local calculator. Native menus contain only a fixed synthetic date domain and grouping. It does not accept arbitrary text, upload files, coordinates, real station data, personal information, accounts, tokens, analytics, transactions or private records. No cookies or persistent browser storage are used by the app. The only fetched dataset is its same-origin bundled catalogue; linked official references are normal user-activated anchors and are never auto-fetched by the application. Refresh clears draft state.
+
+A restrictive meta content security policy permits only same-origin script, styles, images and catalogue connections. It rejects base and form-action changes. The application validates the bounded catalogue and constructs text/DOM/SVG elements with controlled tag names and attribute values. It does not render user HTML, run arbitrary code, or interpret input as CSS. The graph uses numeric presentation-only coordinates derived from validated values.
+
+Report a suspected project security issue through GitHub's private vulnerability reporting facility if enabled, instead of posting secret material or actionable exploit instructions. Provide the exact source snapshot, browser, narrow observed behavior and expected behavior. Do not include personal information, credentials, operational weather records or reports about external services. Repository scanning and test results are useful snapshot checks, not proof of absence of future vulnerabilities.
