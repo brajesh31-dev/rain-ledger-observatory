@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="260" viewBox="0 0 420 260">
+<rect x="12" y="12" width="396" height="236" rx="5" fill="#e9e3cf" stroke="#173d46"/>
+<g stroke="#173d46" stroke-opacity=".18"><path d="M32 40H388M32 70H388M32 100H388M32 130H388M32 160H388M32 190H388M32 220H388"/><path d="M52 32V228M82 32V228M112 32V228M142 32V228M172 32V228M202 32V228M232 32V228M262 32V228M292 32V228M322 32V228M352 32V228"/></g>
+<g fill="#376c76" stroke="#173d46" stroke-width="2"><path d="M140 54C125 83 93 115 93 144a47 47 0 0 0 94 0c0-29-32-61-47-90Z"/><path d="M271 87c-12 24-35 48-35 70a35 35 0 0 0 70 0c0-22-23-46-35-70Z" fill="#bb6d4e"/></g>
+<g fill="none" stroke="#f8f2dc" stroke-width="2"><path d="M118 117c-17 32 1 48 15 49M255 137c-9 20 1 30 9 33"/></g>
+<g fill="#173d46" font-family="monospace" font-size="10"><text x="34" y="37">PLATE 01 // SYMBOLIC GAUGES</text><text x="34" y="235">NOT AN OBSERVATION</text><text x="325" y="235">R·L / 60</text></g>
+<path d="M196 48V210M190 48h12M190 210h12" stroke="#173d46" stroke-dasharray="3 3"/>
+<circle cx="343" cy="73" r="19" fill="none" stroke="#173d46"/><path d="M331 61l24 24m0-24-24 24" stroke="#173d46"/>
+</svg>
