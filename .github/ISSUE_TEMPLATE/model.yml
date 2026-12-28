@@ -1,0 +1,14 @@
+name: Arithmetic discrepancy
+description: Report a missingness, sum, range or pairing discrepancy
+body:
+  - type: textarea
+    attributes:
+      label: Exact selected window and grouping
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Independent expected arithmetic and actual output
+      description: Include only the fictional example.
+    validations:
+      required: true
