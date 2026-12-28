@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An original fictional rainfall register for exploring missing readings, measured totals and same-day comparisons.">
+<meta name="theme-color" content="#173d46">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="canonical" href="https://brajesh31-dev.github.io/rain-ledger-observatory/">
+<link rel="icon" href="./plate.svg?v=428b137ab716">
+<link rel="stylesheet" href="./style.css?v=6581cfc76f53">
+<title>Rain Ledger Observatory</title>
+<script type="module" src="./app.mjs?v=165bf7dd5018"></script>
+</head>
+<body>
+<a class="skip" href="#notebook">Skip to the notebook</a>
+<header class="mast"><a href="./" class="brand">R<span>·</span>L / OBSERVATORY</a><span>FIELD REGISTER / 01</span><a href="#record">About the record</a></header>
+<main id="notebook">
+<section class="hero">
+<div><p class="eyebrow">A STUDY IN ABSENT MARKS <span>—</span> NO. 050</p><h1>Rain<br><i>ledger.</i></h1><p class="intro">The difference between no rain and no reading belongs on the page. Compare two imaginary gauges over sixty calendar days.</p><p class="stamp">FICTIONAL TEACHING DATA · NOT WEATHER OBSERVATIONS</p></div>
+<img src="./plate.svg?v=428b137ab716" alt="" width="420" height="260">
+</section>
+<section aria-labelledby="controls-heading" class="paper workspace">
+<div class="section-head"><span class="index">01 / WINDOW</span><h2 id="controls-heading">Choose a period</h2></div>
+<p id="load" role="status">Opening the sample register…</p><button id="retry" hidden>Retry local catalogue</button>
+<div id="work" hidden>
+<div class="controls">
+<label>From<select id="start"></select></label><label>Through<select id="end"></select></label>
+<label>Plot grouping<select id="group"><option value="day">Daily marks</option><option value="month">Monthly subtotals</option></select></label>
+<button id="apply" class="primary">Apply window</button><button id="reset">Reset period</button>
+</div>
+<p id="pending" role="status"></p><p id="error" role="alert" hidden></p>
+<div id="results">
+<section class="results-head"><div><span class="index">02 / RECEIPT</span><h2 id="range-title">Period receipt</h2></div><span id="calendar"></span></section>
+<div class="receipts" id="receipts"></div>
+<section class="pair"><p class="eyebrow">03 / MATCHED COVERAGE</p><h2>Same-day ledger</h2><p id="pair"></p><p>Only dates with entries in both fictional registers contribute. Difference is Moss Arcade minus Cinder Glass, not a weather trend.</p></section>
+<section aria-labelledby="plot-title" class="plot-section"><div class="section-head"><span class="index">04 / GRAPH</span><h2 id="plot-title">Ink traces</h2></div><p>Shared vertical scale. Blue and copper marks represent the two gauges. A circle marks zero; a cross marks no reading. Monthly totals include measured entries only.</p><div id="chart" class="chart" aria-hidden="true"></div><p id="scale" class="scale"></p></section>
+<section aria-labelledby="table-title"><div class="section-head"><span class="index">05 / TRANSCRIPTION</span><h2 id="table-title">Exact register</h2></div><div class="table-wrap"><table><caption id="caption">Daily entries, millimetres</caption><thead><tr><th scope="col">Period</th><th scope="col">Cinder Glass</th><th scope="col">Moss Arcade</th></tr></thead><tbody id="table"></tbody></table></div></section>
+</div>
+</div>
+</section>
+<section id="record" class="record"><p class="eyebrow">06 / PROVENANCE</p><h2>Read the ink, not the sky.</h2><p>All values and station names here are invented for arithmetic practice. January–February 2024 is a fixed calendar, not a historical observation record. No forecasts, real places, site advice or probability estimates are provided.</p><p>Editorial inspiration: <a href="https://www.spaceappschallenge.org/2025/challenges/">NASA Space Apps 2025 challenge index</a> (weather data interfaces). For real observational documentation, see <a href="https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily">NOAA GHCN Daily</a>. This is neither agency's data, app, or challenge entry.</p></section>
+</main>
+<footer>RAIN LEDGER / ORIGINAL INDEPENDENT EDUCATIONAL PREVIEW · ALL STATE LOCAL AND TEMPORARY</footer>
+</body>
+</html>
